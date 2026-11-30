@@ -64,5 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Daisy Pay is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Daisy Pay Inc. provides a platform that connects brands with content creators to amplify marketing campaigns through authentic social media engagement. The service enables brands to launch creator‑driven promotions, track performance, and boost organic reach, while creators can monetize their audiences via sponsored content. Daisy Pay offers tools for campaign management, analytics, and compliance, aiming to streamline influencer marketing for modern teams.
+
+**Areas:** Company · Payments · InfluencerMarketing · SaaS · CreatorEconomy
+
+## Daisy Pay on APIs.io
+
+Everything profiled for Daisy Pay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/daisy-pay/](https://apis.io/providers/daisy-pay/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Daisy Pay API](https://apis.io/apis/daisy-pay/daisy-pay-api/) — Daisy Pay provides a platform connecting brands with creators to run influencer marketing campaigns.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Daisy Pay Domain Security](https://apis.io/security/daisy-pay/daisy-pay-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://daisypay.io/)
+- [Documentation](https://daisypay.io/resources)
+- [Getting started](https://daisypay.io/how)
+- [Blog](https://daisypay.io/blog)
+- [Terms of service](https://daisypay.io/terms)
+- [Privacy policy](https://daisypay.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 12.0** — emerging · rubric 0.30.0 · scored 2026-11-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.7** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.1** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/daisy-pay/](https://apis.io/providers/daisy-pay/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Daisy Pay: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/daisy-pay/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
